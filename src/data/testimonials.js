@@ -1,0 +1,48 @@
+// ── Testimonials Data ───────────────────────────────────────────────────────
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Tatenda Moyo',
+    course: 'Welding & Fabrication',
+    year: '2023',
+    text: 'After completing the Welding course at Gweru VTC, I landed a job at a local steel fabrication company within two weeks. The practical training was top-notch and the instructors were very experienced.',
+    avatar: 'TM',
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: 'Rudo Chikwanda',
+    course: 'Hairdressing & Beauty',
+    year: '2023',
+    text: 'I now own my own salon in Gweru CBD! Gweru VTC gave me the skills and confidence to start my own business. The fees were very affordable and the training was excellent.',
+    avatar: 'RC',
+    rating: 5,
+  },
+  {
+    id: 3,
+    name: 'Simba Ncube',
+    course: 'Information Technology',
+    year: '2024',
+    text: 'The IT course transformed my career. I am now working as an IT support technician and earning a good salary. Gweru VTC is the best investment I have made in my life.',
+    avatar: 'SN',
+    rating: 5,
+  },
+  {
+    id: 4,
+    name: 'Farai Mutasa',
+    course: 'Catering & Hospitality',
+    year: '2024',
+    text: 'I always loved cooking but never had formal training. Gweru VTC gave me professional culinary skills. I am now a chef at a local hotel and loving every moment of it.',
+    avatar: 'FM',
+    rating: 5,
+  },
+  {
+    id: 5,
+    name: 'Priscilla Dube',
+    course: 'Dressmaking & Textiles',
+    year: '2023',
+    text: 'The dressmaking course helped me start my own tailoring business from home. I make a good income and work flexible hours. Thank you Gweru VTC!',
+    avatar: 'PD',
+    rating: 5,
+  },
+]
